@@ -5,3 +5,4 @@
 - [RunPod](https://www.runpod.io/)
 - [Hyperstack](https://www.hyperstack.cloud/)
 - [Vultr](https://www.vultr.com/)
+- [Apidly Cloud](https://apidly.com/)
